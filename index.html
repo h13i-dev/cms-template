@@ -17,9 +17,10 @@
     <nav class="site-nav">
       <ul>
         <li><a href="index.html">ホーム</a></li>
-        <li><a href="news/index.html">お知らせ</a></li>
+        <li><a href="info/index.html">お知らせ</a></li>
         <li><a href="news/category-product.html">製品</a></li>
         <li><a href="news/category-event.html">イベント</a></li>
+        <li><a href="keyword/index.html">キーワード</a></li>
       </ul>
     </nav>
   </div>
@@ -28,51 +29,131 @@
 <section class="hero">
   <div class="container">
     <h1 class="hero__title">Sample Blog</h1>
-    <p class="hero__lead">ヘッドレスCMS連携を学ぶための静的テンプレート</p>
+    <p class="hero__lead">製品・イベント・技術情報をお届けします。</p>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
     <div class="section__head">
-      <h2 class="section__title">最新のお知らせ</h2>
-      <a href="news/index.html" class="section__more">すべて見る →</a>
+      <h2 class="section__title">記事一覧</h2>
+      <a href="news/index.html" class="section__more">アーカイブを見る →</a>
     </div>
 
     <div class="card-grid">
-      <a href="news/article-detail.html" class="card">
+      <article class="card">
         <img src="https://placehold.jp/600x400.png" alt="" class="card__thumb">
         <div class="card__body">
-          <div class="card__meta">
-            <time datetime="2026-04-12">2026.04.12</time>
-            <span class="badge badge--product">製品</span>
-          </div>
-          <h3 class="card__title">新製品「Sample Pro X1」を発表しました</h3>
+          <h3 class="card__title"><a href="news/article-detail.html">新製品「Sample Pro X1」を発表しました</a></h3>
+          <ul class="card__tags">
+            <li><a href="tag/tag-newproduct.html" class="tag">新製品</a></li>
+            <li><a href="tag/tag-topics.html" class="tag">トピックス</a></li>
+          </ul>
+          <time class="card__date" datetime="2026-04-12">2026年04月12日</time>
         </div>
-      </a>
+      </article>
 
-      <a href="news/article-detail.html" class="card">
+      <article class="card">
         <img src="https://placehold.jp/600x400.png" alt="" class="card__thumb">
         <div class="card__body">
-          <div class="card__meta">
-            <time datetime="2026-03-20">2026.03.20</time>
-            <span class="badge badge--info">お知らせ</span>
-          </div>
-          <h3 class="card__title">公式サイトをリニューアルしました</h3>
+          <h3 class="card__title"><a href="news/article-detail.html">春の新製品発表会を開催します</a></h3>
+          <ul class="card__tags">
+            <li><a href="tag/tag-event.html" class="tag">イベント</a></li>
+            <li><a href="tag/tag-newproduct.html" class="tag">新製品</a></li>
+          </ul>
+          <time class="card__date" datetime="2026-02-15">2026年02月15日</time>
         </div>
-      </a>
+      </article>
 
-      <a href="news/article-detail.html" class="card">
+      <article class="card">
         <img src="https://placehold.jp/600x400.png" alt="" class="card__thumb">
         <div class="card__body">
-          <div class="card__meta">
-            <time datetime="2026-02-15">2026.02.15</time>
-            <span class="badge badge--event">イベント</span>
-          </div>
-          <h3 class="card__title">春の新製品発表会を開催します</h3>
+          <h3 class="card__title"><a href="news/article-detail.html">既存製品アップデート（v2.5）リリース</a></h3>
+          <ul class="card__tags">
+            <li><a href="tag/tag-update.html" class="tag">アップデート</a></li>
+            <li><a href="tag/tag-tech.html" class="tag">技術情報</a></li>
+          </ul>
+          <time class="card__date" datetime="2026-01-30">2026年01月30日</time>
         </div>
-      </a>
+      </article>
+
+      <article class="card">
+        <img src="https://placehold.jp/600x400.png" alt="" class="card__thumb">
+        <div class="card__body">
+          <h3 class="card__title"><a href="news/article-detail.html">技術カンファレンス2025登壇報告</a></h3>
+          <ul class="card__tags">
+            <li><a href="tag/tag-event.html" class="tag">イベント</a></li>
+            <li><a href="tag/tag-tech.html" class="tag">技術情報</a></li>
+            <li><a href="tag/tag-topics.html" class="tag">トピックス</a></li>
+          </ul>
+          <time class="card__date" datetime="2025-11-05">2025年11月05日</time>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://placehold.jp/600x400.png" alt="" class="card__thumb">
+        <div class="card__body">
+          <h3 class="card__title"><a href="news/article-detail.html">新シリーズ「Sample Lite」発売のお知らせ</a></h3>
+          <ul class="card__tags">
+            <li><a href="tag/tag-newproduct.html" class="tag">新製品</a></li>
+          </ul>
+          <time class="card__date" datetime="2025-09-18">2025年09月18日</time>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://placehold.jp/600x400.png" alt="" class="card__thumb">
+        <div class="card__body">
+          <h3 class="card__title"><a href="news/article-detail.html">新ブランドラインを発表</a></h3>
+          <ul class="card__tags">
+            <li><a href="tag/tag-rebrand.html" class="tag">リブランド</a></li>
+            <li><a href="tag/tag-topics.html" class="tag">トピックス</a></li>
+          </ul>
+          <time class="card__date" datetime="2025-04-01">2025年04月01日</time>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://placehold.jp/600x400.png" alt="" class="card__thumb">
+        <div class="card__body">
+          <h3 class="card__title"><a href="news/article-detail.html">第3回ユーザー会開催レポート</a></h3>
+          <ul class="card__tags">
+            <li><a href="tag/tag-event.html" class="tag">イベント</a></li>
+          </ul>
+          <time class="card__date" datetime="2024-10-22">2024年10月22日</time>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://placehold.jp/600x400.png" alt="" class="card__thumb">
+        <div class="card__body">
+          <h3 class="card__title"><a href="news/article-detail.html">製品ラインナップ刷新のお知らせ</a></h3>
+          <ul class="card__tags">
+            <li><a href="tag/tag-rebrand.html" class="tag">リブランド</a></li>
+            <li><a href="tag/tag-update.html" class="tag">アップデート</a></li>
+          </ul>
+          <time class="card__date" datetime="2024-07-15">2024年07月15日</time>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="https://placehold.jp/600x400.png" alt="" class="card__thumb">
+        <div class="card__body">
+          <h3 class="card__title"><a href="news/article-detail.html">ベータユーザー募集セミナー開催</a></h3>
+          <ul class="card__tags">
+            <li><a href="tag/tag-event.html" class="tag">イベント</a></li>
+          </ul>
+          <time class="card__date" datetime="2024-02-20">2024年02月20日</time>
+        </div>
+      </article>
     </div>
+
+    <nav class="pagination" aria-label="ページ送り">
+      <span class="is-current">1</span>
+      <a href="#">2</a>
+      <a href="#">3</a>
+      <a href="#">→</a>
+    </nav>
   </div>
 </section>
 

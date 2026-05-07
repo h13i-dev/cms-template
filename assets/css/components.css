@@ -270,6 +270,10 @@ a.tag:hover {
 
 .card__body {
   padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
 }
 
 .card__meta {
@@ -278,13 +282,90 @@ a.tag:hover {
   display: flex;
   align-items: center;
   gap: 8px;
-  margin-bottom: 8px;
 }
 
 .card__title {
   font-size: 15px;
   font-weight: 600;
   line-height: 1.5;
+  letter-spacing: 0.02em;
+}
+
+.card__title a {
+  color: inherit;
+}
+
+.card__title a::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.card__title a:hover {
+  opacity: 1;
+}
+
+.card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.card__date {
+  text-align: right;
+  font-size: 13px;
+  color: var(--color-text-sub);
+  margin-top: auto;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.card__tags a,
+.card__tags li,
+.card__date {
+  position: relative;
+  z-index: 2;
+}
+
+/* Large tag chip (tag一覧ページ用) */
+.tag-list-large {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.tag-chip-large {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  background: var(--color-bg-soft);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: 14px;
+  color: var(--color-text);
+  transition: all 0.2s;
+}
+
+.tag-chip-large::before {
+  content: "#";
+  color: var(--color-text-sub);
+}
+
+.tag-chip-large:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  opacity: 1;
+}
+
+.tag-count {
+  font-size: 12px;
+  color: var(--color-text-sub);
+  background: #fff;
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
 }
 
 @media (max-width: 768px) {
@@ -327,6 +408,57 @@ a.tag:hover {
   background: var(--color-accent);
   border-color: var(--color-accent);
   color: #fff;
+}
+
+/* ===== Info list (お知らせ用シンプルリスト) ===== */
+.info-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-item {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.info-item.is-hidden {
+  display: none;
+}
+
+.info-link {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 24px;
+  align-items: baseline;
+  padding: 18px 12px;
+  transition: background 0.2s;
+}
+
+.info-link:hover {
+  opacity: 1;
+  background: var(--color-accent-soft);
+}
+
+.info-date {
+  font-size: 14px;
+  color: var(--color-text-sub);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.info-title {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .info-link {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding: 14px 8px;
+  }
+  .info-date {
+    font-size: 13px;
+  }
 }
 
 /* ===== Empty state ===== */
