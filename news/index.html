@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お知らせ | Sample Blog</title>
+  <link rel="stylesheet" href="../assets/css/reset.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <p class="site-title"><a href="../index.html">Sample Blog</a></p>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="../index.html">ホーム</a></li>
+        <li><a href="index.html">お知らせ</a></li>
+        <li><a href="category-product.html">製品</a></li>
+        <li><a href="category-event.html">イベント</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="main">
+  <div class="container">
+    <h1 class="page-title">お知らせ</h1>
+    <p class="page-lead">最新のニュース・製品情報・イベント情報をお届けします。</p>
+
+    <div class="year-tabs" role="tablist">
+      <button class="year-tab is-active" data-year="2026" role="tab">2026</button>
+      <button class="year-tab" data-year="2025" role="tab">2025</button>
+      <button class="year-tab" data-year="2024" role="tab">2024</button>
+    </div>
+
+    <div class="category-filter">
+      <button class="cat-btn is-active" data-cat="all">全て</button>
+      <button class="cat-btn" data-cat="info">お知らせ</button>
+      <button class="cat-btn" data-cat="product">製品</button>
+      <button class="cat-btn" data-cat="event">イベント</button>
+    </div>
+
+    <ul class="article-list">
+      <!-- 2026 -->
+      <li class="article-item" data-year="2026" data-cat="product">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2026-04-12">2026.04.12</time>
+          <span class="badge badge--product">製品</span>
+          <div>
+            <h2 class="article-title">新製品「Sample Pro X1」を発表しました</h2>
+            <p class="article-excerpt">次世代のフラッグシップモデルとして「Sample Pro X1」を発表しました。従来比2倍の処理速度と新機能を搭載。</p>
+          </div>
+        </a>
+      </li>
+
+      <li class="article-item" data-year="2026" data-cat="info">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2026-03-20">2026.03.20</time>
+          <span class="badge badge--info">お知らせ</span>
+          <div>
+            <h2 class="article-title">公式サイトをリニューアルしました</h2>
+            <p class="article-excerpt">サイト全体のデザインを刷新し、より見やすく使いやすい構成に変更しました。</p>
+          </div>
+        </a>
+      </li>
+
+      <li class="article-item" data-year="2026" data-cat="event">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2026-02-15">2026.02.15</time>
+          <span class="badge badge--event">イベント</span>
+          <div>
+            <h2 class="article-title">春の新製品発表会を開催します</h2>
+            <p class="article-excerpt">2026年4月10日にオンライン形式で新製品発表会を開催。事前登録受付中です。</p>
+          </div>
+        </a>
+      </li>
+
+      <li class="article-item" data-year="2026" data-cat="product">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2026-01-30">2026.01.30</time>
+          <span class="badge badge--product">製品</span>
+          <div>
+            <h2 class="article-title">既存製品アップデート（v2.5）リリース</h2>
+            <p class="article-excerpt">使い勝手の改善と新機能を追加するメジャーアップデートをリリースしました。</p>
+          </div>
+        </a>
+      </li>
+
+      <li class="article-item" data-year="2026" data-cat="info">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2026-01-10">2026.01.10</time>
+          <span class="badge badge--info">お知らせ</span>
+          <div>
+            <h2 class="article-title">新年のご挨拶</h2>
+            <p class="article-excerpt">2026年も変わらぬご支援を賜りますよう、よろしくお願い申し上げます。</p>
+          </div>
+        </a>
+      </li>
+
+      <!-- 2025 -->
+      <li class="article-item is-hidden" data-year="2025" data-cat="info">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2025-12-20">2025.12.20</time>
+          <span class="badge badge--info">お知らせ</span>
+          <div>
+            <h2 class="article-title">年末年始の営業時間について</h2>
+            <p class="article-excerpt">2025年12月29日〜2026年1月3日まで休業させていただきます。</p>
+          </div>
+        </a>
+      </li>
+
+      <li class="article-item is-hidden" data-year="2025" data-cat="event">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2025-11-05">2025.11.05</time>
+          <span class="badge badge--event">イベント</span>
+          <div>
+            <h2 class="article-title">技術カンファレンス2025登壇報告</h2>
+            <p class="article-excerpt">国内最大規模の技術カンファレンスにて、CTOが基調講演を行いました。</p>
+          </div>
+        </a>
+      </li>
+
+      <li class="article-item is-hidden" data-year="2025" data-cat="product">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2025-09-18">2025.09.18</time>
+          <span class="badge badge--product">製品</span>
+          <div>
+            <h2 class="article-title">新シリーズ「Sample Lite」発売のお知らせ</h2>
+            <p class="article-excerpt">エントリーモデル向けの新シリーズを2025年10月1日より販売開始します。</p>
+          </div>
+        </a>
+      </li>
+
+      <li class="article-item is-hidden" data-year="2025" data-cat="info">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2025-06-07">2025.06.07</time>
+          <span class="badge badge--info">お知らせ</span>
+          <div>
+            <h2 class="article-title">サーバーメンテナンス実施のお知らせ</h2>
+            <p class="article-excerpt">6月15日深夜にサーバーメンテナンスを実施します。サービスが一時停止しますのでご了承ください。</p>
+          </div>
+        </a>
+      </li>
+
+      <li class="article-item is-hidden" data-year="2025" data-cat="product">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2025-04-01">2025.04.01</time>
+          <span class="badge badge--product">製品</span>
+          <div>
+            <h2 class="article-title">新ブランドラインを発表</h2>
+            <p class="article-excerpt">創業10周年を記念し、新たなブランドラインを発表しました。</p>
+          </div>
+        </a>
+      </li>
+
+      <!-- 2024 -->
+      <li class="article-item is-hidden" data-year="2024" data-cat="info">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2024-12-10">2024.12.10</time>
+          <span class="badge badge--info">お知らせ</span>
+          <div>
+            <h2 class="article-title">サポート窓口移転のお知らせ</h2>
+            <p class="article-excerpt">2025年1月よりサポート窓口を移転します。連絡先に変更はございません。</p>
+          </div>
+        </a>
+      </li>
+
+      <li class="article-item is-hidden" data-year="2024" data-cat="event">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2024-10-22">2024.10.22</time>
+          <span class="badge badge--event">イベント</span>
+          <div>
+            <h2 class="article-title">第3回ユーザー会開催レポート</h2>
+            <p class="article-excerpt">全国から200名以上のユーザー様にご参加いただきました。当日の様子を公開します。</p>
+          </div>
+        </a>
+      </li>
+
+      <li class="article-item is-hidden" data-year="2024" data-cat="product">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2024-07-15">2024.07.15</time>
+          <span class="badge badge--product">製品</span>
+          <div>
+            <h2 class="article-title">製品ラインナップ刷新のお知らせ</h2>
+            <p class="article-excerpt">既存ラインナップを整理し、新たな3シリーズに再編しました。</p>
+          </div>
+        </a>
+      </li>
+
+      <li class="article-item is-hidden" data-year="2024" data-cat="info">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2024-05-08">2024.05.08</time>
+          <span class="badge badge--info">お知らせ</span>
+          <div>
+            <h2 class="article-title">新オフィス移転のお知らせ</h2>
+            <p class="article-excerpt">業務拡大に伴い、本社オフィスを移転しました。新住所は以下の通りです。</p>
+          </div>
+        </a>
+      </li>
+
+      <li class="article-item is-hidden" data-year="2024" data-cat="event">
+        <a href="article-detail.html" class="article-link">
+          <time class="article-date" datetime="2024-02-20">2024.02.20</time>
+          <span class="badge badge--event">イベント</span>
+          <div>
+            <h2 class="article-title">ベータユーザー募集セミナー開催</h2>
+            <p class="article-excerpt">新サービスのベータユーザー向けセミナーを開催します。参加無料です。</p>
+          </div>
+        </a>
+      </li>
+    </ul>
+
+    <p class="empty" hidden id="empty-state">該当する記事はありません。</p>
+
+    <nav class="pagination" aria-label="ページ送り">
+      <span class="is-current">1</span>
+      <a href="#">2</a>
+      <a href="#">3</a>
+      <a href="#">→</a>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Sample Blog</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    const yearTabs = document.querySelectorAll('.year-tab');
+    const catBtns = document.querySelectorAll('.cat-btn');
+    const items = document.querySelectorAll('.article-item');
+    const emptyState = document.getElementById('empty-state');
+
+    let currentYear = '2026';
+    let currentCat = 'all';
+
+    function applyFilter() {
+      let visibleCount = 0;
+      items.forEach((item) => {
+        const matchYear = item.dataset.year === currentYear;
+        const matchCat = currentCat === 'all' || item.dataset.cat === currentCat;
+        const visible = matchYear && matchCat;
+        item.classList.toggle('is-hidden', !visible);
+        if (visible) visibleCount++;
+      });
+      emptyState.hidden = visibleCount > 0;
+    }
+
+    yearTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        yearTabs.forEach((t) => t.classList.remove('is-active'));
+        tab.classList.add('is-active');
+        currentYear = tab.dataset.year;
+        applyFilter();
+      });
+    });
+
+    catBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        catBtns.forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        currentCat = btn.dataset.cat;
+        applyFilter();
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>

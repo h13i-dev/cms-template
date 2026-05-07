@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample Blog</title>
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <p class="site-title"><a href="index.html">Sample Blog</a></p>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="news/index.html">お知らせ</a></li>
+        <li><a href="news/category-product.html">製品</a></li>
+        <li><a href="news/category-event.html">イベント</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1 class="hero__title">Sample Blog</h1>
+    <p class="hero__lead">ヘッドレスCMS連携を学ぶための静的テンプレート</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section__head">
+      <h2 class="section__title">最新のお知らせ</h2>
+      <a href="news/index.html" class="section__more">すべて見る →</a>
+    </div>
+
+    <div class="card-grid">
+      <a href="news/article-detail.html" class="card">
+        <img src="https://placehold.jp/600x400.png" alt="" class="card__thumb">
+        <div class="card__body">
+          <div class="card__meta">
+            <time datetime="2026-04-12">2026.04.12</time>
+            <span class="badge badge--product">製品</span>
+          </div>
+          <h3 class="card__title">新製品「Sample Pro X1」を発表しました</h3>
+        </div>
+      </a>
+
+      <a href="news/article-detail.html" class="card">
+        <img src="https://placehold.jp/600x400.png" alt="" class="card__thumb">
+        <div class="card__body">
+          <div class="card__meta">
+            <time datetime="2026-03-20">2026.03.20</time>
+            <span class="badge badge--info">お知らせ</span>
+          </div>
+          <h3 class="card__title">公式サイトをリニューアルしました</h3>
+        </div>
+      </a>
+
+      <a href="news/article-detail.html" class="card">
+        <img src="https://placehold.jp/600x400.png" alt="" class="card__thumb">
+        <div class="card__body">
+          <div class="card__meta">
+            <time datetime="2026-02-15">2026.02.15</time>
+            <span class="badge badge--event">イベント</span>
+          </div>
+          <h3 class="card__title">春の新製品発表会を開催します</h3>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Sample Blog</p>
+  </div>
+</footer>
+
+</body>
+</html>
